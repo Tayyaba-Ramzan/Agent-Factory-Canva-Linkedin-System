@@ -1,0 +1,14 @@
+# Claude Code
+.claude/
+
+# Validation files (internal testing)
+validation_output.md
+VALIDATION_REPORT.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
